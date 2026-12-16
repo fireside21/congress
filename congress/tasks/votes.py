@@ -71,7 +71,7 @@ def run(options):
 def vote_ids_for_house(congress, session_year, options):
     vote_ids = []
 
-    index_page = "https://clerk.house.gov/evs/%s/index.asp" % session_year
+    index_page = "https://clerk.house.gov/evslegacy/%s/index.asp" % session_year
     group_page = r"ROLL_(\d+)\.asp"
     link_pattern = r"http://clerk.house.gov/cgi-bin/vote.asp\?year=%s&rollnumber=(\d+)" % session_year
 
